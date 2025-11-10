@@ -1,0 +1,211 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Projects\\VSProjects\\SideJob\\AngularTestProjectApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{505CC81F-6768-464F-927D-5920B2625C89}|AngularTestProjectApi\\AngularTestProjectApi.csproj|d:\\projects\\vsprojects\\sidejob\\angulartestprojectapi\\angulartestprojectapi\\controllers\\registrationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{505CC81F-6768-464F-927D-5920B2625C89}|AngularTestProjectApi\\AngularTestProjectApi.csproj|solutionrelative:angulartestprojectapi\\controllers\\registrationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{505CC81F-6768-464F-927D-5920B2625C89}|AngularTestProjectApi\\AngularTestProjectApi.csproj|d:\\projects\\vsprojects\\sidejob\\angulartestprojectapi\\angulartestprojectapi\\infrastructure\\repositories\\registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{505CC81F-6768-464F-927D-5920B2625C89}|AngularTestProjectApi\\AngularTestProjectApi.csproj|solutionrelative:angulartestprojectapi\\infrastructure\\repositories\\registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{505CC81F-6768-464F-927D-5920B2625C89}|AngularTestProjectApi\\AngularTestProjectApi.csproj|d:\\projects\\vsprojects\\sidejob\\angulartestprojectapi\\angulartestprojectapi\\application\\interfaces\\iregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{505CC81F-6768-464F-927D-5920B2625C89}|AngularTestProjectApi\\AngularTestProjectApi.csproj|solutionrelative:angulartestprojectapi\\application\\interfaces\\iregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{505CC81F-6768-464F-927D-5920B2625C89}|AngularTestProjectApi\\AngularTestProjectApi.csproj|d:\\projects\\vsprojects\\sidejob\\angulartestprojectapi\\angulartestprojectapi\\infrastructure\\mapper\\automapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{505CC81F-6768-464F-927D-5920B2625C89}|AngularTestProjectApi\\AngularTestProjectApi.csproj|solutionrelative:angulartestprojectapi\\infrastructure\\mapper\\automapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{505CC81F-6768-464F-927D-5920B2625C89}|AngularTestProjectApi\\AngularTestProjectApi.csproj|d:\\projects\\vsprojects\\sidejob\\angulartestprojectapi\\angulartestprojectapi\\infrastructure\\context\\registrationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{505CC81F-6768-464F-927D-5920B2625C89}|AngularTestProjectApi\\AngularTestProjectApi.csproj|solutionrelative:angulartestprojectapi\\infrastructure\\context\\registrationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{505CC81F-6768-464F-927D-5920B2625C89}|AngularTestProjectApi\\AngularTestProjectApi.csproj|d:\\projects\\vsprojects\\sidejob\\angulartestprojectapi\\angulartestprojectapi\\application\\models\\registrationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{505CC81F-6768-464F-927D-5920B2625C89}|AngularTestProjectApi\\AngularTestProjectApi.csproj|solutionrelative:angulartestprojectapi\\application\\models\\registrationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{505CC81F-6768-464F-927D-5920B2625C89}|AngularTestProjectApi\\AngularTestProjectApi.csproj|d:\\projects\\vsprojects\\sidejob\\angulartestprojectapi\\angulartestprojectapi\\domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{505CC81F-6768-464F-927D-5920B2625C89}|AngularTestProjectApi\\AngularTestProjectApi.csproj|solutionrelative:angulartestprojectapi\\domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{505CC81F-6768-464F-927D-5920B2625C89}|AngularTestProjectApi\\AngularTestProjectApi.csproj|d:\\projects\\vsprojects\\sidejob\\angulartestprojectapi\\angulartestprojectapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{505CC81F-6768-464F-927D-5920B2625C89}|AngularTestProjectApi\\AngularTestProjectApi.csproj|solutionrelative:angulartestprojectapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{505CC81F-6768-464F-927D-5920B2625C89}|AngularTestProjectApi\\AngularTestProjectApi.csproj|d:\\projects\\vsprojects\\sidejob\\angulartestprojectapi\\angulartestprojectapi\\domain\\entities\\branch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{505CC81F-6768-464F-927D-5920B2625C89}|AngularTestProjectApi\\AngularTestProjectApi.csproj|solutionrelative:angulartestprojectapi\\domain\\entities\\branch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{505CC81F-6768-464F-927D-5920B2625C89}|AngularTestProjectApi\\AngularTestProjectApi.csproj|d:\\projects\\vsprojects\\sidejob\\angulartestprojectapi\\angulartestprojectapi\\application\\interfaces\\iauth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{505CC81F-6768-464F-927D-5920B2625C89}|AngularTestProjectApi\\AngularTestProjectApi.csproj|solutionrelative:angulartestprojectapi\\application\\interfaces\\iauth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{505CC81F-6768-464F-927D-5920B2625C89}|AngularTestProjectApi\\AngularTestProjectApi.csproj|d:\\projects\\vsprojects\\sidejob\\angulartestprojectapi\\angulartestprojectapi\\application\\models\\branchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{505CC81F-6768-464F-927D-5920B2625C89}|AngularTestProjectApi\\AngularTestProjectApi.csproj|solutionrelative:angulartestprojectapi\\application\\models\\branchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 289,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Projects\\VSProjects\\SideJob\\AngularTestProjectApi\\AngularTestProjectApi\\Program.cs",
+              "RelativeDocumentMoniker": "AngularTestProjectApi\\Program.cs",
+              "ToolTip": "D:\\Projects\\VSProjects\\SideJob\\AngularTestProjectApi\\AngularTestProjectApi\\Program.cs",
+              "RelativeToolTip": "AngularTestProjectApi\\Program.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAACEAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:44:19.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AutoMapper.cs",
+              "DocumentMoniker": "D:\\Projects\\VSProjects\\SideJob\\AngularTestProjectApi\\AngularTestProjectApi\\Infrastructure\\Mapper\\AutoMapper.cs",
+              "RelativeDocumentMoniker": "AngularTestProjectApi\\Infrastructure\\Mapper\\AutoMapper.cs",
+              "ToolTip": "D:\\Projects\\VSProjects\\SideJob\\AngularTestProjectApi\\AngularTestProjectApi\\Infrastructure\\Mapper\\AutoMapper.cs",
+              "RelativeToolTip": "AngularTestProjectApi\\Infrastructure\\Mapper\\AutoMapper.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:42:01.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RegistrationContext.cs",
+              "DocumentMoniker": "D:\\Projects\\VSProjects\\SideJob\\AngularTestProjectApi\\AngularTestProjectApi\\Infrastructure\\Context\\RegistrationContext.cs",
+              "RelativeDocumentMoniker": "AngularTestProjectApi\\Infrastructure\\Context\\RegistrationContext.cs",
+              "ToolTip": "D:\\Projects\\VSProjects\\SideJob\\AngularTestProjectApi\\AngularTestProjectApi\\Infrastructure\\Context\\RegistrationContext.cs",
+              "RelativeToolTip": "AngularTestProjectApi\\Infrastructure\\Context\\RegistrationContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:04:26.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Registration.cs",
+              "DocumentMoniker": "D:\\Projects\\VSProjects\\SideJob\\AngularTestProjectApi\\AngularTestProjectApi\\Infrastructure\\Repositories\\Registration.cs",
+              "RelativeDocumentMoniker": "AngularTestProjectApi\\Infrastructure\\Repositories\\Registration.cs",
+              "ToolTip": "D:\\Projects\\VSProjects\\SideJob\\AngularTestProjectApi\\AngularTestProjectApi\\Infrastructure\\Repositories\\Registration.cs",
+              "RelativeToolTip": "AngularTestProjectApi\\Infrastructure\\Repositories\\Registration.cs",
+              "ViewState": "AQIAACIAAAAAAAAAAAAtwDwAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T16:47:51.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BranchDTO.cs",
+              "DocumentMoniker": "D:\\Projects\\VSProjects\\SideJob\\AngularTestProjectApi\\AngularTestProjectApi\\Application\\Models\\BranchDTO.cs",
+              "RelativeDocumentMoniker": "AngularTestProjectApi\\Application\\Models\\BranchDTO.cs",
+              "ToolTip": "D:\\Projects\\VSProjects\\SideJob\\AngularTestProjectApi\\AngularTestProjectApi\\Application\\Models\\BranchDTO.cs",
+              "RelativeToolTip": "AngularTestProjectApi\\Application\\Models\\BranchDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T14:30:06.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IAuth.cs",
+              "DocumentMoniker": "D:\\Projects\\VSProjects\\SideJob\\AngularTestProjectApi\\AngularTestProjectApi\\Application\\Interfaces\\IAuth.cs",
+              "RelativeDocumentMoniker": "AngularTestProjectApi\\Application\\Interfaces\\IAuth.cs",
+              "ToolTip": "D:\\Projects\\VSProjects\\SideJob\\AngularTestProjectApi\\AngularTestProjectApi\\Application\\Interfaces\\IAuth.cs",
+              "RelativeToolTip": "AngularTestProjectApi\\Application\\Interfaces\\IAuth.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T13:29:44.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IRegistration.cs",
+              "DocumentMoniker": "D:\\Projects\\VSProjects\\SideJob\\AngularTestProjectApi\\AngularTestProjectApi\\Application\\Interfaces\\IRegistration.cs",
+              "RelativeDocumentMoniker": "AngularTestProjectApi\\Application\\Interfaces\\IRegistration.cs",
+              "ToolTip": "D:\\Projects\\VSProjects\\SideJob\\AngularTestProjectApi\\AngularTestProjectApi\\Application\\Interfaces\\IRegistration.cs",
+              "RelativeToolTip": "AngularTestProjectApi\\Application\\Interfaces\\IRegistration.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAkAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T13:28:32.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RegistrationDTO.cs",
+              "DocumentMoniker": "D:\\Projects\\VSProjects\\SideJob\\AngularTestProjectApi\\AngularTestProjectApi\\Application\\Models\\RegistrationDTO.cs",
+              "RelativeDocumentMoniker": "AngularTestProjectApi\\Application\\Models\\RegistrationDTO.cs",
+              "ToolTip": "D:\\Projects\\VSProjects\\SideJob\\AngularTestProjectApi\\AngularTestProjectApi\\Application\\Models\\RegistrationDTO.cs",
+              "RelativeToolTip": "AngularTestProjectApi\\Application\\Models\\RegistrationDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAYAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T13:24:59.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Projects\\VSProjects\\SideJob\\AngularTestProjectApi\\AngularTestProjectApi\\Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "AngularTestProjectApi\\Domain\\Entities\\User.cs",
+              "ToolTip": "D:\\Projects\\VSProjects\\SideJob\\AngularTestProjectApi\\AngularTestProjectApi\\Domain\\Entities\\User.cs",
+              "RelativeToolTip": "AngularTestProjectApi\\Domain\\Entities\\User.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAIAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T13:18:54.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Branch.cs",
+              "DocumentMoniker": "D:\\Projects\\VSProjects\\SideJob\\AngularTestProjectApi\\AngularTestProjectApi\\Domain\\Entities\\Branch.cs",
+              "RelativeDocumentMoniker": "AngularTestProjectApi\\Domain\\Entities\\Branch.cs",
+              "ToolTip": "D:\\Projects\\VSProjects\\SideJob\\AngularTestProjectApi\\AngularTestProjectApi\\Domain\\Entities\\Branch.cs",
+              "RelativeToolTip": "AngularTestProjectApi\\Domain\\Entities\\Branch.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAUAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T13:20:27.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RegistrationController.cs",
+              "DocumentMoniker": "D:\\Projects\\VSProjects\\SideJob\\AngularTestProjectApi\\AngularTestProjectApi\\Controllers\\RegistrationController.cs",
+              "RelativeDocumentMoniker": "AngularTestProjectApi\\Controllers\\RegistrationController.cs",
+              "ToolTip": "D:\\Projects\\VSProjects\\SideJob\\AngularTestProjectApi\\AngularTestProjectApi\\Controllers\\RegistrationController.cs",
+              "RelativeToolTip": "AngularTestProjectApi\\Controllers\\RegistrationController.cs",
+              "ViewState": "AQIAACEAAAAAAAAAAAA1wDAAAABYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T20:13:04.006Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 111,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
